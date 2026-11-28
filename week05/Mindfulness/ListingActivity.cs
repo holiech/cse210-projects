@@ -40,7 +40,7 @@ public class ListingActivity : Activity
         DisplayEndingMessage();
     }
 
-    // Keeps reading lines until the time is up.
+
     public List<string> GetListFromUser()
     {
         List<string> items = new List<string>();

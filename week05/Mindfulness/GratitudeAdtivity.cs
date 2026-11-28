@@ -7,8 +7,7 @@ public class GratitudeActivity : Activity
     private List<string> _unusedPrompts;
 
     public GratitudeActivity()
-        : base("Gratitude",
-               "This activity will help you focus on the good in your life by having you write down things you are grateful for, then reading them back to yourself.")
+        : base("Gratitude", "This activity will help you focus on the good in your life by having you write down things you are grateful for, then reading them back to yourself.")
     {
         _unusedPrompts = new List<string>();
         _prompts = new List<string>
@@ -37,7 +36,6 @@ public class GratitudeActivity : Activity
         DisplayEndingMessage();
     }
 
-    // Keeps reading lines until the time is up.
     public List<string> GetGratitudeList()
     {
         List<string> items = new List<string>();
@@ -56,7 +54,7 @@ public class GratitudeActivity : Activity
         return items;
     }
 
-    // Shows each item one at a time with a short pause.
+    
     public void DisplayGratitudeList(List<string> items)
     {
         Console.WriteLine();

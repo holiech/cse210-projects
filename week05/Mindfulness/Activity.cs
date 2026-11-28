@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.Threading;
 
-// Base class: everything the activities have in common lives here.
 public class Activity
 {
     protected string _name;
@@ -45,7 +44,6 @@ public class Activity
         ShowSpinner(4);
     }
 
-    // Shows a spinning line. "\b \b" erases the last character.
     public void ShowSpinner(int seconds)
     {
         string[] frames = { "|", "/", "-", "\\" };
@@ -72,8 +70,6 @@ public class Activity
         }
     }
 
-    // Picks a random item and removes it from the unused list so it is not
-    // repeated. When the unused list is empty, it is refilled from the full list.
     protected string GetRandomItem(List<string> allItems, List<string> unusedItems)
     {
         if (unusedItems.Count == 0)
@@ -87,7 +83,6 @@ public class Activity
         return item;
     }
 
-    // Keeps asking until the user types a whole number greater than 0.
     private int GetNumber()
     {
         int number;
